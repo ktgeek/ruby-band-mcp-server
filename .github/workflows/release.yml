@@ -38,7 +38,7 @@ jobs:
       - run: bundle exec rbs collection install
       - run: bundle exec rake
       - run: gem build band-mcp-server.gemspec
-      - uses: rubygems/configure-rubygems-credentials@v2.1.0
+      - uses: rubygems/configure-rubygems-credentials@v2.2.0
       - run: gem push band-mcp-server-*.gem
 
   image:
